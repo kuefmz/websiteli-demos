@@ -12,7 +12,7 @@ Spanish static concept for a local bicycle workshop, prepared 2026-12-04.
 
 ## Content boundaries
 
-The page is labelled a Websiteli concept demo, not an official site, and has noindex/nofollow metadata. The bicycle is original inline SVG artwork, not a client photograph or logo. The location panel is explicitly an illustrative schematic, with a Google Maps search button for real directions. Service categories are illustrative consultation topics and visibly require owner confirmation. No reviews, prices, turnaround promises or business history are invented. The 5,000 MXN website offer is in the outreach draft, not presented as a bike repair price.
+The page is labelled a Websiteli concept demo, not an official site, and has noindex/nofollow metadata. The bicycle is original inline SVG artwork, not a client photograph or logo. The location panel embeds Google Maps using the public workshop name and full address; a separate Google Maps button remains available for directions. The iframe is lazy-loaded and the location is served by Google. Service categories are illustrative consultation topics and visibly require owner confirmation. No reviews, prices, turnaround promises or business history are invented. The 5,000 MXN website offer is in the outreach draft, not presented as a bike repair price.
 
 ## Functionality
 
@@ -25,3 +25,7 @@ Serve index.html directly; no build or dependencies. Publish this same new folde
 Demo URL: https://kuefmz.github.io/websiteli-demos/prospects/2026-12-04-bici-sos-servicio/
 
 Before any official launch, get owner approval of the design, brand assets, services, address, preferred contact number, hours and privacy requirements. Google Fonts is an optional external stylesheet with local font fallbacks. No third-party photos or tracking scripts are used.
+
+## Outreach attribution
+
+The WhatsApp reply uses utm_source=whatsapp, utm_medium=outreach, utm_campaign=bici_sos_demo and utm_content=demo_reply. Parameters identify the shared demo link; no analytics tracker is installed by this change.
