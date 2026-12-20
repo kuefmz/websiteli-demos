@@ -12,11 +12,25 @@
 .chooser{margin:18px 0 0;padding:20px 23px;background:linear-gradient(150deg,#212227,#16171a);border:1px solid var(--line);border-radius:9px}
 .chooser-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.chooser-head h2{font-size:19px;letter-spacing:-.025em;margin:0}.chooser-head span{color:var(--muted);font-size:12px}.chooser-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}.choice-wrap{display:flex;flex-direction:column;min-width:0;border-radius:5px;overflow:hidden;background:#202126;border:1px solid #41434a;transition:transform .15s,border-color .15s}.choice-wrap:hover{border-color:var(--race-light);transform:translateY(-2px)}.choice{width:100%;flex:1;text-align:left;display:flex;flex-direction:column;background:none;border:0;padding:0;color:white;min-height:92px}.choice-content{padding:13px 12px;width:100%;display:flex;gap:8px;align-items:center;justify-content:space-between;flex:1}.choice-name{display:block;font-weight:800;line-height:1.25;font-size:15px;overflow-wrap:anywhere}.choice-sub{display:block;font-size:11px;color:var(--muted);margin-top:5px}.choice-arrow{color:var(--race-light);font-size:24px;line-height:1}.choice-photo{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;object-position:center}.choice-credit{font-size:9px;color:var(--muted);display:block;padding:0 12px 7px}.chooser[data-step="0"] .choice{min-height:88px}.field.active select{border-color:var(--race-light);box-shadow:inset 0 0 0 1px #ed17292b}.field.done label::after{content:" ✓";color:#76d398}
 @media(max-width:680px){.chooser{padding:15px;margin-top:13px}.chooser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.chooser-head h2{font-size:16px}.chooser-head span{font-size:11px}.choice-content{padding:11px 10px}.choice-name{font-size:14px}.choice-sub{font-size:11px}}
+
+.enquiry{margin:26px 0 0;display:grid;grid-template-columns:minmax(235px,.8fr) minmax(0,1.5fr);overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#191a1e}
+.enquiry-intro{padding:32px 28px;background:linear-gradient(142deg,#3c191e 0%,#24191d 43%,#1b1c20 100%);border-left:5px solid var(--race);display:flex;flex-direction:column;justify-content:center;gap:13px}
+.enquiry-intro h2{font-size:clamp(28px,3.5vw,43px);margin:0;line-height:1.08;letter-spacing:-.045em}.enquiry-intro h2 em{color:var(--race-light);font-style:normal}.enquiry-intro p{margin:0;color:var(--muted);line-height:1.6}
+.enquiry-summary{border-top:1px solid #605056;padding-top:16px;margin-top:8px;color:#f7f7f8;font-size:14px;overflow-wrap:anywhere}.enquiry-summary strong{display:block;font-size:16px;margin-bottom:5px}.enquiry-summary small{display:block;color:var(--muted)}
+.enquiry-form{padding:26px;min-width:0}.enquiry-form h3{margin:0 0 14px;font-size:18px}.enquiry-form .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.enquiry-form label:not(.consent-label){display:block;font-size:13px;color:var(--muted);font-weight:650;margin:0 0 5px}
+.enquiry-form input:not([type=checkbox]):not([type=hidden]),.enquiry-form textarea,.enquiry-form select{width:100%;min-width:0;border:1px solid #42444c;border-radius:6px;background:#24262b;color:var(--white);padding:11px 12px;min-height:44px;font:inherit;outline-offset:3px}
+.enquiry-form input[readonly]{background:#1d1e22;color:#d0d0d5}.enquiry-form textarea{min-height:100px;resize:vertical}.enquiry-form .full{grid-column:1/-1}.enquiry-form h3.vehicle-form-title{margin-top:23px}.enquiry-form input::placeholder,.enquiry-form textarea::placeholder{color:#85868e}
+.enquiry-form .consent-label{display:flex;align-items:flex-start;gap:9px;color:var(--muted);font-size:13px;line-height:1.5;margin:16px 0}.consent-label input{accent-color:var(--race);width:17px;height:17px;flex:none;margin:2px 0 0}
+.enquiry-form .submit-quote,.quote-jump{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--race);color:white;border:0;border-radius:6px;min-height:44px;padding:12px 19px;font-weight:750;text-decoration:none;cursor:pointer}.submit-quote{width:100%}.enquiry-form .submit-quote:disabled{background:#393b42;color:#b5b6bf;cursor:not-allowed}.quote-jump:hover,.submit-quote:not(:disabled):hover{background:#ff3445}.quote-jump{margin-top:15px}.enquiry-form .form-note{font-size:12px;margin:9px 0 0;color:var(--muted)}.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#enquiry{scroll-margin-top:20px}.hero .quote-jump{margin-top:18px}
+@media(max-width:760px){.enquiry{grid-template-columns:1fr}.enquiry-intro{padding:23px}.enquiry-form{padding:20px}}
+@media(max-width:460px){.enquiry-form .form-grid{grid-template-columns:1fr}.enquiry-form{padding:16px}.enquiry-intro{padding:19px}}
+
 </style></head>
 <body>
 <header class="nav wrap"><a class="brand" href="https://websiteli.ch/"><span class="mark" aria-hidden="true">W</span> Websiteli</a><a class="back" href="../../">← All demos</a></header>
 <section class="hero">
-<div class="wrap"><div class="hero-copy"><h1>Unlock your<br><em>performance.</em></h1><p>Explore your engine’s potential. Select your vehicle and compare available tuning profiles in real time.</p></div></div>
+<div class="wrap"><div class="hero-copy"><h1>Unlock your<br><em>performance.</em></h1><p>Explore your engine’s potential. Select your vehicle and compare available tuning profiles in real time.</p><a class="quote-jump" href="#enquiry">Request a quote →</a></div></div>
 <span class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrari_488_Pista_2_Genf_2018.jpg" target="_blank" rel="noopener">Alexander Migl</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
 </section>
 <main class="wrap">
@@ -55,8 +69,40 @@
 <article class="chart"><h3>Peak power <span>PS · zero-based scale</span></h3><div class="chart-body"><div class="axis-y" id="ps-axis"></div><div class="plot" id="ps-plot"></div></div><div class="axis-x" id="ps-x"></div></article>
 <article class="chart torque"><h3>Peak torque <span>Nm · zero-based scale</span></h3><div class="chart-body"><div class="axis-y" id="nm-axis"></div><div class="plot" id="nm-plot"></div></div><div class="axis-x" id="nm-x"></div></article>
 </div><p class="disclaimer">Each point is a published peak for one tuning profile, not an RPM sample. Lines connect profiles for comparison only; custom targets are not measured dyno results.</p></section>
-<section class="panel table-shell"><h2>Performance comparison</h2><table class="data-table"><thead><tr><th>Metric</th><th>Factory</th><th>Your target</th><th>Gain</th></tr></thead><tbody><tr><td>Power</td><td id="ps-table-stock"></td><td id="ps-table-target"></td><td id="ps-table-gain"></td></tr><tr><td>Torque</td><td id="nm-table-stock"></td><td id="nm-table-target"></td><td id="nm-table-gain"></td></tr></tbody></table><p class="disclaimer">Tuner-published figures are indicative, not guaranteed. Stage 2 may require compatible hardware and approval for road use. No fuel savings are predicted.</p></section>
+<section class="panel table-shell"><h2>Performance comparison</h2><table class="data-table"><thead><tr><th>Metric</th><th>Factory</th><th>Your target</th><th>Gain</th></tr></thead><tbody><tr><td>Power</td><td id="ps-table-stock"></td><td id="ps-table-target"></td><td id="ps-table-gain"></td></tr><tr><td>Torque</td><td id="nm-table-stock"></td><td id="nm-table-target"></td><td id="nm-table-gain"></td></tr></tbody></table><p class="disclaimer">Tuner-published figures are indicative, not guaranteed. Stage 2 may require compatible hardware and approval for road use. No fuel savings are predicted.</p><a class="quote-jump" href="#enquiry">Request a quote with these targets →</a></section>
 </section>
+
+<section class="enquiry" id="enquiry" aria-labelledby="enquiry-title">
+  <div class="enquiry-intro"><h2 id="enquiry-title">Make it <em>yours.</em></h2>
+    <p>Request a tailored tuning quote. Select a vehicle above to include your performance targets, or enter your car details manually.</p>
+    <div class="enquiry-summary" id="enquiry-summary" aria-live="polite"><strong>No vehicle selected</strong><small>Enter the details of your car in the form.</small></div>
+  </div>
+  <form id="enquiry-form" class="enquiry-form" method="post" target="_blank" rel="noopener">
+    <h3>Your contact details</h3>
+    <div class="form-grid">
+      <div><label for="quote-name">Full name *</label><input id="quote-name" name="name" autocomplete="name" required maxlength="100" placeholder="Your name"></div>
+      <div><label for="quote-email">Email address *</label><input id="quote-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
+      <div class="full"><label for="quote-phone">Phone number (optional)</label><input id="quote-phone" name="phone" type="tel" autocomplete="tel" maxlength="50" placeholder="+41 …"></div>
+    </div>
+    <h3 class="vehicle-form-title">Your vehicle</h3>
+    <div class="form-grid">
+      <div><label for="quote-make">Manufacturer *</label><input id="quote-make" name="make" required maxlength="100" placeholder="e.g. BMW"></div>
+      <div><label for="quote-model">Model *</label><input id="quote-model" name="model" required maxlength="100" placeholder="e.g. M5"></div>
+      <div><label for="quote-generation">Generation / year</label><input id="quote-generation" name="generation" maxlength="150" placeholder="e.g. F90 / 2020"></div>
+      <div><label for="quote-engine">Engine / variant</label><input id="quote-engine" name="engine" maxlength="180" placeholder="e.g. 4.4 V8"></div>
+      <div class="full" id="manual-profile-wrap"><label for="quote-manual-profile">Preferred tuning profile</label><select id="quote-manual-profile"><option>Not sure yet</option><option>Eco</option><option>Stage 1</option><option>Stage 2</option><option>Custom</option></select></div>
+      <div class="full"><label for="quote-message">Tell us what you are looking for</label><textarea id="quote-message" name="message" maxlength="2000" placeholder="Current modifications, performance goals, questions…"></textarea></div>
+    </div>
+    <input type="hidden" name="requestId" id="quote-id"><input type="hidden" name="profile" id="quote-profile" value="Not sure yet">
+    <input type="hidden" name="stockPs" id="quote-stock-ps"><input type="hidden" name="stockNm" id="quote-stock-nm">
+    <input type="hidden" name="targetPs" id="quote-target-ps"><input type="hidden" name="targetNm" id="quote-target-nm">
+    <div class="honeypot" aria-hidden="true"><label for="quote-website">Leave blank</label><input id="quote-website" name="website" tabindex="-1" autocomplete="off" maxlength="100"></div>
+    <label class="consent-label"><input type="checkbox" name="consent" value="yes" required> <span>I agree that my contact and vehicle details may be used to respond to this enquiry. *</span></label>
+    <button class="submit-quote" id="quote-submit" type="submit" disabled>Request my quote →</button>
+    <p class="form-note" id="quote-status" role="status">Online enquiry submission will be enabled when the form connection is configured.</p>
+  </form>
+</section>
+
 <footer class="data-footer"><p class="source-credits">Local stock catalogue: <a href="https://github.com/gor3a/vehicle-makes-models" target="_blank" rel="noopener">vehicle-makes-models</a> / autoevolution · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. Only documented tuning variants appear in the configurator.</p><div class="links"><a href="data/index.json" target="_blank" rel="noopener">Stock database JSON</a><a href="data/tuning-references.json" target="_blank" rel="noopener">Original references</a><a href="data/tuning-profiles.json" target="_blank" rel="noopener">Tuning profiles JSON</a><button type="button" id="export-csv" disabled>Download stock CSV</button></div></footer>
 <p class="error" id="error" role="alert" hidden></p>
 </main>
@@ -96,7 +142,7 @@ function error(t){$('error').textContent=t;$('error').hidden=!t}
 function options(i,values){const el=selects[i];el.replaceChildren(new Option(names[i],''));for(const v of values)el.add(new Option(v.label??v,v.value??v));el.value='';el.disabled=!values.length}
 function uniq(rows,key){return [...new Set(rows.map(r=>r[key]))].sort(sort)}
 function filter(count){return refs.filter(r=>['brand','model','generation','id'].slice(0,count).every((k,i)=>r[k]===selects[i].value))}
-function resetAfter(i){for(let j=i+1;j<4;j++)options(j,[]);record=null;$('performance').hidden=true;$('empty').hidden=false}
+function resetAfter(i){for(let j=i+1;j<4;j++)options(j,[]);record=null;$('performance').hidden=true;$('empty').hidden=false;syncEnquiry()}
 
 function showChooser(){
  const i=selects.findIndex(el=>!el.value);
@@ -185,7 +231,7 @@ function update(){
  const c=charts[k];if(c){for(const p of c.points){p.marker.classList.toggle('active',p.id===mode);if(p.id==='target'){p.v=v;p.val.textContent=fmt(v,k);p.marker.style.setProperty('--y',100*v/c.cap+'%');p.marker.setAttribute('aria-valuenow',v);p.marker.setAttribute('aria-valuetext',fmt(v,k));p.marker.setAttribute('aria-label','Drag your '+(k==='ps'?'power':'torque')+' target: '+fmt(v,k));}}positionLines(k)}
  }
  const ratio=Math.round((pct('ps')+pct('nm'))/2);$('gain-slider').value=ratio;$('gain-slider').style.setProperty('--fill',ratio+'%');$('gain-slider').setAttribute('aria-valuetext',ratio+'% of range');$('linked-label').textContent=mode==='custom'?'Custom target · adjust power and torque together':'Adjust both values or drag either gauge.';$('mode-desc').textContent=descriptions[mode];if(mode!=='stock'&&mode!=='custom')$('source-link').href=record.profiles[mode].source;else $('source-link').href=record.profiles.stage1.source;
- document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));syncEnquiry();
 }
 for(const k of ['ps','nm']){$(k+'-slider').addEventListener('input',e=>custom(k,+e.target.value));bindGauge(k)}
 $('gain-slider').addEventListener('input',e=>{if(!record)return;const f=+e.target.value/100;for(const k of ['ps','nm']){const lo=record.profiles.stock[k];target[k]=Math.round(lo+(max[k]-lo)*f)}mode='custom';update()});
@@ -195,5 +241,43 @@ $('export-csv').addEventListener('click',async()=>{const btn=$('export-csv');if(
  const rows=[['make','model','generation','yearStart','yearEnd','bodyType',...manifest.engineColumns].map(csvCell).join(',')];for(let i=0;i<manifest.chunks.length;i+=4){const chunks=await Promise.all(manifest.chunks.slice(i,i+4).map(local));for(const chunk of chunks)for(const [brand,m] of chunk)for(const g of m[3])for(const e of g[4])rows.push([brand,m[0],g[0],g[1],g[2],g[3],...e].map(csvCell).join(','))}
  const url=URL.createObjectURL(new Blob([rows.join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='vehicle-catalogue.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
  }catch(e){error('CSV export failed. The static JSON files are listed in the stock database index.')}finally{btn.disabled=false;btn.textContent='Download stock CSV'}});
+
+// Public web-app deployment URL, filled after the private Sheet's Apps Script is deployed.
+// The private spreadsheet ID and recipient remain server-side.
+const ENQUIRY_ENDPOINT='';
+const enquiryForm=$('enquiry-form');
+let enquiryAuto=false,previousPayload='',previousId='';
+function syncEnquiry(){
+ const fields={make:'brand',model:'model',generation:'generation',engine:'engine'};
+ if(record){
+  for(const [field,key] of Object.entries(fields)){const input=$('quote-'+field);input.value=record[key];input.readOnly=true}
+  $('quote-profile').value=mode==='custom'?'Custom':labels[mode];$('manual-profile-wrap').hidden=true;
+  for(const k of ['ps','nm']){$('quote-stock-'+k).value=record.profiles.stock[k];$('quote-target-'+k).value=target[k]}
+  const head=document.createElement('strong'),detail=document.createElement('small');
+  head.textContent=record.brand+' '+displayModel(record.model)+' · '+$('quote-profile').value;
+  detail.textContent=record.profiles.stock.ps+' PS / '+record.profiles.stock.nm+' Nm → '+target.ps+' PS / '+target.nm+' Nm';
+  $('enquiry-summary').replaceChildren(head,detail);enquiryAuto=true;
+ }else{
+  for(const field of Object.keys(fields)){const input=$('quote-'+field);if(enquiryAuto)input.value='';input.readOnly=false}
+  $('manual-profile-wrap').hidden=false;$('quote-profile').value=$('quote-manual-profile').value;
+  for(const k of ['ps','nm']){$('quote-stock-'+k).value='';$('quote-target-'+k).value=''}
+  const head=document.createElement('strong'),detail=document.createElement('small');head.textContent='No vehicle selected';detail.textContent='Enter the details of your car in the form.';$('enquiry-summary').replaceChildren(head,detail);enquiryAuto=false;
+ }
+}
+$('quote-manual-profile').addEventListener('change',()=>{if(!record)$('quote-profile').value=$('quote-manual-profile').value});
+const connected=/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(ENQUIRY_ENDPOINT);
+if(connected){enquiryForm.action=ENQUIRY_ENDPOINT;$('quote-submit').disabled=false;$('quote-status').textContent='A confirmation page will open in a new tab after you submit.'}
+enquiryForm.addEventListener('submit',e=>{
+ if(!connected){e.preventDefault();return;}
+ syncEnquiry();
+ const fields=new FormData(enquiryForm);fields.delete('requestId');
+ const payload=JSON.stringify([...fields.entries()]);
+ if(payload!==previousPayload||!previousId){previousId=crypto.randomUUID();previousPayload=payload}
+ $('quote-id').value=previousId;
+ $('quote-status').textContent='Check the newly opened confirmation page for the submission result.';
+});
+syncEnquiry();
+
 init();
 </script></body></html>
+
