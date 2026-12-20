@@ -7,6 +7,11 @@
 @media(max-width:680px){.wrap{width:calc(100% - 28px)}.hero{min-height:288px}.hero::before{left:10%;background-position:65% center}.hero::after{background:linear-gradient(90deg,#111216ee,#11121699 55%,#11121633),linear-gradient(0deg,#111216dd,transparent 40%)}.hero-copy{padding:38px 0 67px}.hero h1{font-size:clamp(38px,10vw,62px)}.hero p{font-size:14px;max-width:290px}.hero-credit{font-size:9px;bottom:34px}.selection{padding:16px;margin-top:-30px}.selectors{grid-template-columns:1fr 1fr;gap:11px 8px}.field select{font-size:16px;min-height:49px;padding:9px}.empty{margin:18px 0 28px}.empty>div{padding:15px}.empty h2,.empty h3{font-size:15px}.empty p{font-size:12px}.vehicle-head{grid-template-columns:1fr;gap:5px}.source-pill{text-align:left}.dashboard{grid-template-columns:1fr}.vehicle-card{display:grid;grid-template-columns:minmax(110px,37%) minmax(0,1fr)}.vehicle-card:has(.vehicle-photo[hidden]){grid-template-columns:1fr}.vehicle-photo img{height:calc(100% - 40px);min-height:100px;aspect-ratio:auto}.vehicle-info{padding:15px}.gauges{gap:8px}.metric{padding:14px 10px}.metric-title{font-size:12px}.metric-title span{font-size:10px}.gauge-number{font-size:clamp(27px,8vw,58px)}.gauge-number small{font-size:12px;margin-left:2px}.gain-line{font-size:12px}.metric .compare{font-size:10px}.linked{grid-template-columns:1fr;gap:5px}.graphs{padding:16px}.graph-heading{align-items:start;flex-direction:column;margin-bottom:15px;gap:5px}.chart-grid{grid-template-columns:1fr;gap:18px}.chart-body{height:214px}.table-shell{padding:15px}.data-table{font-size:12px}.data-footer{flex-direction:column}.data-footer .links{justify-content:start}}
 @media(max-width:360px){.selectors{grid-template-columns:1fr}.gauges{grid-template-columns:1fr}.empty{grid-template-columns:1fr}.axis-x{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Visual vehicle selection, in addition to the compact selectors. */
+.chooser{margin:18px 0 0;padding:20px 23px;background:linear-gradient(150deg,#212227,#16171a);border:1px solid var(--line);border-radius:9px}
+.chooser-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.chooser-head h2{font-size:19px;letter-spacing:-.025em;margin:0}.chooser-head span{color:var(--muted);font-size:12px}.chooser-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}.choice-wrap{display:flex;flex-direction:column;min-width:0;border-radius:5px;overflow:hidden;background:#202126;border:1px solid #41434a;transition:transform .15s,border-color .15s}.choice-wrap:hover{border-color:var(--race-light);transform:translateY(-2px)}.choice{width:100%;flex:1;text-align:left;display:flex;flex-direction:column;background:none;border:0;padding:0;color:white;min-height:92px}.choice-content{padding:13px 12px;width:100%;display:flex;gap:8px;align-items:center;justify-content:space-between;flex:1}.choice-name{display:block;font-weight:800;line-height:1.25;font-size:15px;overflow-wrap:anywhere}.choice-sub{display:block;font-size:11px;color:var(--muted);margin-top:5px}.choice-arrow{color:var(--race-light);font-size:24px;line-height:1}.choice-photo{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;object-position:center}.choice-credit{font-size:9px;color:var(--muted);display:block;padding:0 12px 7px}.chooser[data-step="0"] .choice{min-height:88px}.field.active select{border-color:var(--race-light);box-shadow:inset 0 0 0 1px #ed17292b}.field.done label::after{content:" ✓";color:#76d398}
+@media(max-width:680px){.chooser{padding:15px;margin-top:13px}.chooser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.chooser-head h2{font-size:16px}.chooser-head span{font-size:11px}.choice-content{padding:11px 10px}.choice-name{font-size:14px}.choice-sub{font-size:11px}}
 </style></head>
 <body>
 <header class="nav wrap"><a class="brand" href="https://websiteli.ch/"><span class="mark" aria-hidden="true">W</span> Websiteli</a><a class="back" href="../../">← All demos</a></header>
@@ -25,6 +30,7 @@
 </div>
 <p class="status" id="status" role="status" aria-live="polite">Loading vehicle catalogue…</p>
 </section>
+<section class="chooser" id="chooser" hidden aria-label="Visual vehicle selection"><div class="chooser-head"><h2 id="chooser-title"></h2><span id="chooser-count"></span></div><div class="chooser-grid" id="chooser-grid"></div></section>
 <section class="empty" id="empty" aria-label="Tuning profiles">
 <div class="first"><h2>Start with your car</h2><p>Choose all four vehicle details to see available maps, peak gains and interactive charts.</p></div>
 <div><h3 class="stage-name">Eco</h3><p>Efficiency-focused calibration where documented.</p></div>
@@ -91,23 +97,44 @@ function options(i,values){const el=selects[i];el.replaceChildren(new Option(nam
 function uniq(rows,key){return [...new Set(rows.map(r=>r[key]))].sort(sort)}
 function filter(count){return refs.filter(r=>['brand','model','generation','id'].slice(0,count).every((k,i)=>r[k]===selects[i].value))}
 function resetAfter(i){for(let j=i+1;j<4;j++)options(j,[]);record=null;$('performance').hidden=true;$('empty').hidden=false}
+
+function showChooser(){
+ const i=selects.findIndex(el=>!el.value);
+ selects.forEach((el,n)=>{el.closest('.field').classList.toggle('active',n===i);el.closest('.field').classList.toggle('done',!!el.value)});
+ const host=$('chooser');host.hidden=i<0||!refs.length;if(host.hidden)return;
+ host.dataset.step=i;const rows=filter(i),key=['brand','model','generation','id'][i],values=i===3?rows.map(r=>r.id):uniq(rows,key);
+ $('chooser-title').textContent=['Choose a manufacturer','Choose a model','Choose a generation','Choose an engine'][i];
+ $('chooser-count').textContent=values.length+' '+['manufacturers','models','generations','engines'][i];
+ $('chooser-grid').replaceChildren(...values.map(v=>{
+  const matches=rows.filter(r=>r[key]===v),r=matches[0],name=i===1?displayModel(v):i===3?r.engine:v;
+  const sub=i===3?fmt(r.hp,'ps')+' / '+fmt(r.nm,'nm'):matches.length+' tuning variant'+(matches.length===1?'':'s');
+  const wrap=document.createElement('div');wrap.className='choice-wrap';const button=document.createElement('button');button.type='button';button.className='choice';button.setAttribute('aria-label',name+' · '+sub);
+  const photo=i===1||i===2?matches.map(photoFor).find(Boolean):null;
+  if(photo){const img=document.createElement('img');img.className='choice-photo';img.src=photo.src;img.alt='Model reference';img.loading='lazy';img.addEventListener('error',()=>{img.hidden=true;const cr=wrap.querySelector('.choice-credit');if(cr)cr.hidden=true});button.append(img)}
+  const content=document.createElement('div');content.className='choice-content';const text=document.createElement('div'),title=document.createElement('span'),detail=document.createElement('span'),arrow=document.createElement('span');title.className='choice-name';title.textContent=name;detail.className='choice-sub';detail.textContent=sub;arrow.className='choice-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');text.append(title,detail);content.append(text,arrow);button.append(content);wrap.append(button);
+  if(photo){const credit=document.createElement('a');credit.className='choice-credit';credit.href=photo.source;credit.target='_blank';credit.rel='noopener';credit.textContent=photo.author+' · '+photo.license;wrap.append(credit)}
+  button.addEventListener('click',()=>{selects[i].value=v;onSelect(i);const next=$('chooser-grid').querySelector('button');if(next&&!$('chooser').hidden)next.focus({preventScroll:true});else $('vehicle-title').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+  return wrap
+ }))
+}
+
 function onSelect(i){
  resetAfter(i);
- if(!selects[i].value)return;
+ if(!selects[i].value){showChooser();return;}
  const rows=filter(i+1);
  if(i===0)options(1,uniq(rows,'model').map(m=>({label:displayModel(m),value:m})));
  if(i===1)options(2,uniq(rows,'generation'));
  if(i===2)options(3,rows.map(r=>({label:r.engine,value:r.id})).sort((a,b)=>sort(a.label,b.label)));
- if(i===3&&rows.length===1)render(rows[0]);
+ if(i===3&&rows.length===1)render(rows[0]);showChooser();
 }
 selects.forEach((el,i)=>el.addEventListener('change',()=>onSelect(i)));
-$('reset').addEventListener('click',()=>{options(0,uniq(refs,'brand'));resetAfter(0)});
+$('reset').addEventListener('click',()=>{options(0,uniq(refs,'brand'));resetAfter(0);showChooser()});
 async function init(){
  try{
  const [idx,original,profiles]=await Promise.all([local('index.json'),local('tuning-references.json'),local('tuning-profiles.json')]);if(idx.schemaVersion!==1||!Array.isArray(original)||!Array.isArray(profiles))throw Error('Invalid catalogue');manifest=idx;
  const byId=new Map(profiles.map(p=>[p.id,p]));
  refs=original.flatMap(r=>{const p=byId.get(r.id);if(!p||p.stock.ps!==r.hp||p.stock.nm!==r.nm||!finite(r.hp)||!finite(r.nm))return [];const stock={ps:r.hp,nm:r.nm};const usable=Object.fromEntries(Object.entries(p.profiles).filter(([key,v])=>['eco','stage1','stage2'].includes(key)&&finite(v.ps)&&finite(v.nm)&&v.ps>=stock.ps&&v.nm>=stock.nm&&typeof v.source==='string'&&v.source.startsWith('https://')));if(!usable.stage1)return [];return [{...r,generation:p.generation||r.generation,profiles:{stock,...usable}}]});
- if(!refs.length)throw Error('No tuning references');options(0,uniq(refs,'brand'));resetAfter(0);
+ if(!refs.length)throw Error('No tuning references');options(0,uniq(refs,'brand'));resetAfter(0);showChooser();
  say(refs.length+' documented engine variants · '+uniq(refs,'brand').length+' manufacturers','ok');$('export-csv').disabled=false;
  }catch(e){console.error(e);say('Catalogue could not be loaded. Refresh to retry.','error');error('The local data files may still be deploying.')}
 }
@@ -155,7 +182,7 @@ function buildChart(k){
 function positionLines(k){const c=charts[k];if(!c||!record)return;const b=$(k+'-plot').getBoundingClientRect();if(!b.width||!b.height)return;for(const s of c.segments){const a=c.points[s.from],z=c.points[s.to],dx=(z.x-a.x)*b.width/100,dy=-(z.v-a.v)*b.height/c.cap;s.seg.style.left=a.x+'%';s.seg.style.bottom=100*a.v/c.cap+'%';s.seg.style.width=Math.hypot(dx,dy)+'px';s.seg.style.transform='rotate('+Math.atan2(dy,dx)+'rad)'}}
 function update(){
  if(!record)return;for(const k of ['ps','nm']){const lo=record.profiles.stock[k],v=target[k],gain=v-lo,progress=pct(k),slider=$(k+'-slider');slider.value=v;slider.style.setProperty('--fill',progress+'%');slider.setAttribute('aria-valuetext',fmt(v,k));$(k+'-value').textContent=v;$(k+'-gain').textContent='+'+gain+' '+unit[k]+' · +'+(gain/lo*100).toFixed(1)+'%';$(k+'-min').textContent=fmt(lo,k);$(k+'-max').textContent=fmt(max[k],k);$(k+'-table-stock').textContent=fmt(lo,k);$(k+'-table-target').textContent=fmt(v,k);$(k+'-table-gain').textContent='+'+gain+' '+unit[k]+' (+'+(gain/lo*100).toFixed(1)+'%)';drawGauge(k);
- const c=charts[k];if(c){for(const p of c.points){p.marker.classList.toggle('active',p.id===mode);if(p.id==='target'){p.v=v;p.val.textContent=fmt(v,k);p.marker.style.setProperty('--y',100*v/c.cap+'%');p.marker.setAttribute('aria-valuenow',v);p.marker.setAttribute('aria-valuetext',fmt(v,k));}}positionLines(k)}
+ const c=charts[k];if(c){for(const p of c.points){p.marker.classList.toggle('active',p.id===mode);if(p.id==='target'){p.v=v;p.val.textContent=fmt(v,k);p.marker.style.setProperty('--y',100*v/c.cap+'%');p.marker.setAttribute('aria-valuenow',v);p.marker.setAttribute('aria-valuetext',fmt(v,k));p.marker.setAttribute('aria-label','Drag your '+(k==='ps'?'power':'torque')+' target: '+fmt(v,k));}}positionLines(k)}
  }
  const ratio=Math.round((pct('ps')+pct('nm'))/2);$('gain-slider').value=ratio;$('gain-slider').style.setProperty('--fill',ratio+'%');$('gain-slider').setAttribute('aria-valuetext',ratio+'% of range');$('linked-label').textContent=mode==='custom'?'Custom target · adjust power and torque together':'Adjust both values or drag either gauge.';$('mode-desc').textContent=descriptions[mode];if(mode!=='stock'&&mode!=='custom')$('source-link').href=record.profiles[mode].source;else $('source-link').href=record.profiles.stage1.source;
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
