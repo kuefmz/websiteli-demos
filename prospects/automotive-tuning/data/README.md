@@ -19,3 +19,7 @@ Download the stock CSV or JSON from the demo's data export controls. The CSV exp
 ## Rebuild
 
 Download `data/json/all.json` and `data/csv/engines.csv` from the pinned upstream revision into a local input folder, then run `python3 build_catalogue.py ./input ./data`. The script checks make/model/generation/engine parity and writes the same schema. Stage 1 references are independently maintained.
+
+## Interactive tuning profiles (2026-12-20)
+
+`tuning-profiles.json` contains a new, separate, ID-keyed set of vehicle-specific stock, Eco (when explicitly available), Stage 1 and Stage 2 peak references, including source URLs. It does not modify the original 16 references or the full 31,520-engine stock catalogue. The displayed profile pairs are taken from the same tuning provider per vehicle rather than mixing incompatible packages. In some cases a Stage 1 reference differs from the earlier reference because a coherent Stage 1/2 pair is now shown. The selection UI filters to records with valid tuning data and starts with four empty selectors. The graphs connect discrete profile peaks; they are not measured RPM/dyno curves. Custom targets are user requests only, not estimates of achieved output. No Eco value or fuel-saving percentage is inferred where no published peak pair is available. Stage 2 may require supporting hardware and appropriate legal approval.
