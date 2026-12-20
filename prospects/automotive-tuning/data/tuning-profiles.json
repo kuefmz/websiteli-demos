@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ref-01",
+    "stock": {
+      "ps": 625,
+      "nm": 750
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 720,
+        "nm": 900,
+        "source": "https://fastlane-tuning.de/neuigkeiten-lesen/bmw-m5-f90-chiptuning.html"
+      },
+      "stage2": {
+        "ps": 765,
+        "nm": 960,
+        "source": "https://fastlane-tuning.de/neuigkeiten-lesen/bmw-m5-f90-chiptuning.html"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-02",
+    "stock": {
+      "ps": 600,
+      "nm": 750
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 720,
+        "nm": 900,
+        "source": "https://fastlane-tuning.de/neuigkeiten-lesen/bmw-m5-f90-chiptuning.html"
+      },
+      "stage2": {
+        "ps": 765,
+        "nm": 960,
+        "source": "https://fastlane-tuning.de/neuigkeiten-lesen/bmw-m5-f90-chiptuning.html"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-03",
+    "stock": {
+      "ps": 727,
+      "nm": 1000
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 850,
+        "nm": 1100,
+        "source": "https://br-performance.lu/de/luxembourg/chiptuning/fahrzeuge/bmw/m5/g90-2024/m5-44-v8-bi-turbo-phev"
+      },
+      "stage2": {
+        "ps": 900,
+        "nm": 1150,
+        "source": "https://br-performance.lu/de/luxembourg/chiptuning/fahrzeuge/bmw/m5/g90-2024/m5-44-v8-bi-turbo-phev"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-04",
+    "stock": {
+      "ps": 560,
+      "nm": 680
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 680,
+        "nm": 850,
+        "source": "https://br-performance.lu/de/luxembourg/chiptuning/fahrzeuge/bmw/m5/f10-2011-2017/m5-44-v8-bi-turbo"
+      },
+      "stage2": {
+        "ps": 720,
+        "nm": 900,
+        "source": "https://br-performance.lu/de/luxembourg/chiptuning/fahrzeuge/bmw/m5/f10-2011-2017/m5-44-v8-bi-turbo"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-05",
+    "stock": {
+      "ps": 575,
+      "nm": 680
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 680,
+        "nm": 850,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/f10-2010-2016/v8-bi-turbo-competition-575hp-575-ps-423-kw/stage1"
+      },
+      "stage2": {
+        "ps": 712,
+        "nm": 901,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/f10-2010-2016/v8-bi-turbo-competition-575hp-575-ps-423-kw/stage1"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-06",
+    "stock": {
+      "ps": 507,
+      "nm": 520
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 528,
+        "nm": 541,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/e60-2003-2010/v10-507hp-507-ps-373-kw/stage2"
+      },
+      "stage2": {
+        "ps": 537,
+        "nm": 550,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/e60-2003-2010/v10-507hp-507-ps-373-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-07",
+    "stock": {
+      "ps": 400,
+      "nm": 500
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 421,
+        "nm": 525,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/e39-1995-2003/50-v8-400hp-400-ps-294-kw/stage2"
+      },
+      "stage2": {
+        "ps": 430,
+        "nm": 535,
+        "source": "https://motor-tuner.at/chiptuning/bmw/m5/e39-1995-2003/50-v8-400hp-400-ps-294-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-08",
+    "stock": {
+      "ps": 150,
+      "nm": 305
+    },
+    "profiles": {
+      "eco": {
+        "ps": 168,
+        "nm": 343,
+        "source": "https://motor-tuner.at/chiptuning/alfa-romeo/156/2002-2005/19-jtd-150hp-150-ps-110-kw/stage2"
+      },
+      "stage1": {
+        "ps": 185,
+        "nm": 380,
+        "source": "https://motor-tuner.at/chiptuning/alfa-romeo/156/2002-2005/19-jtd-150hp-150-ps-110-kw/stage2"
+      },
+      "stage2": {
+        "ps": 204,
+        "nm": 418,
+        "source": "https://motor-tuner.at/chiptuning/alfa-romeo/156/2002-2005/19-jtd-150hp-150-ps-110-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-09",
+    "stock": {
+      "ps": 720,
+      "nm": 770
+    },
+    "profiles": {
+      "stage1": {
+        "ps": 770,
+        "nm": 900,
+        "source": "https://motor-tuner.at/chiptuning/ferrari/488-gtbspider/2015/39-v8-bi-turbo-pista-720hp-720-ps-530-kw/stage2"
+      },
+      "stage2": {
+        "ps": 785,
+        "nm": 939,
+        "source": "https://motor-tuner.at/chiptuning/ferrari/488-gtbspider/2015/39-v8-bi-turbo-pista-720hp-720-ps-530-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-10",
+    "stock": {
+      "ps": 150,
+      "nm": 320
+    },
+    "profiles": {
+      "eco": {
+        "ps": 173,
+        "nm": 375,
+        "source": "https://boostmap.at/en/chiptuning/audi/a3/8v-mk1-2012-2016/20-tdi-cr-150hp-150-ps-110-kw/stage2/"
+      },
+      "stage1": {
+        "ps": 195,
+        "nm": 430,
+        "source": "https://boostmap.at/en/chiptuning/audi/a3/8v-mk1-2012-2016/20-tdi-cr-150hp-150-ps-110-kw/stage2/"
+      },
+      "stage2": {
+        "ps": 205,
+        "nm": 450,
+        "source": "https://boostmap.at/en/chiptuning/audi/a3/8v-mk1-2012-2016/20-tdi-cr-150hp-150-ps-110-kw/stage2/"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples.",
+    "generation": "8V Mk1 · 2012–2016"
+  },
+  {
+    "id": "ref-11",
+    "stock": {
+      "ps": 190,
+      "nm": 400
+    },
+    "profiles": {
+      "eco": {
+        "ps": 205,
+        "nm": 420,
+        "source": "https://boostmap.at/chiptuning/bmw/3-serie/f3x-lci-06-2015-2019/320d-190hp-190-ps-140-kw/stage2/"
+      },
+      "stage1": {
+        "ps": 220,
+        "nm": 440,
+        "source": "https://boostmap.at/chiptuning/bmw/3-serie/f3x-lci-06-2015-2019/320d-190hp-190-ps-140-kw/stage2/"
+      },
+      "stage2": {
+        "ps": 242,
+        "nm": 484,
+        "source": "https://boostmap.at/chiptuning/bmw/3-serie/f3x-lci-06-2015-2019/320d-190hp-190-ps-140-kw/stage2/"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-12",
+    "stock": {
+      "ps": 190,
+      "nm": 400
+    },
+    "profiles": {
+      "eco": {
+        "ps": 205,
+        "nm": 440,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/g2x-2019/320d-mhev-190hp-190-ps-140-kw/stage2"
+      },
+      "stage1": {
+        "ps": 220,
+        "nm": 480,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/g2x-2019/320d-mhev-190hp-190-ps-140-kw/stage2"
+      },
+      "stage2": {
+        "ps": 242,
+        "nm": 528,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/g2x-2019/320d-mhev-190hp-190-ps-140-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples.",
+    "generation": "G2x · 2020 onwards"
+  },
+  {
+    "id": "ref-13",
+    "stock": {
+      "ps": 184,
+      "nm": 380
+    },
+    "profiles": {
+      "eco": {
+        "ps": 202,
+        "nm": 410,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/f3x-2011-2015/320d-184hp-184-ps-135-kw/stage1"
+      },
+      "stage1": {
+        "ps": 220,
+        "nm": 440,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/f3x-2011-2015/320d-184hp-184-ps-135-kw/stage1"
+      },
+      "stage2": {
+        "ps": 235,
+        "nm": 460,
+        "source": "https://motor-tuner.at/chiptuning/bmw/3-serie/f3x-2011-2015/320d-184hp-184-ps-135-kw/stage1"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples.",
+    "generation": "F3x · 2011–2015"
+  },
+  {
+    "id": "ref-14",
+    "stock": {
+      "ps": 170,
+      "nm": 400
+    },
+    "profiles": {
+      "eco": {
+        "ps": 195,
+        "nm": 450,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w205-2014-2018/220-cdi-170hp-170-ps-125-kw/stage2"
+      },
+      "stage1": {
+        "ps": 220,
+        "nm": 500,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w205-2014-2018/220-cdi-170hp-170-ps-125-kw/stage2"
+      },
+      "stage2": {
+        "ps": 242,
+        "nm": 550,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w205-2014-2018/220-cdi-170hp-170-ps-125-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  },
+  {
+    "id": "ref-15",
+    "stock": {
+      "ps": 170,
+      "nm": 400
+    },
+    "profiles": {
+      "eco": {
+        "ps": 180,
+        "nm": 430,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w204-2007-2010/220-cdi-170hp-170-ps-125-kw/stage2"
+      },
+      "stage1": {
+        "ps": 190,
+        "nm": 460,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w204-2007-2010/220-cdi-170hp-170-ps-125-kw/stage2"
+      },
+      "stage2": {
+        "ps": 209,
+        "nm": 506,
+        "source": "https://motor-tuner.at/chiptuning/mercedes-benz/c/w204-2007-2010/220-cdi-170hp-170-ps-125-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples.",
+    "generation": "W204 · 2007–2010"
+  },
+  {
+    "id": "ref-16",
+    "stock": {
+      "ps": 150,
+      "nm": 320
+    },
+    "profiles": {
+      "eco": {
+        "ps": 173,
+        "nm": 375,
+        "source": "https://motor-tuner.at/chiptuning/volkswagen/golf/golf-7-2017-2019/20-tdi-150hp-150-ps-110-kw/stage2"
+      },
+      "stage1": {
+        "ps": 195,
+        "nm": 430,
+        "source": "https://motor-tuner.at/chiptuning/volkswagen/golf/golf-7-2017-2019/20-tdi-150hp-150-ps-110-kw/stage2"
+      },
+      "stage2": {
+        "ps": 205,
+        "nm": 450,
+        "source": "https://motor-tuner.at/chiptuning/volkswagen/golf/golf-7-2017-2019/20-tdi-150hp-150-ps-110-kw/stage2"
+      }
+    },
+    "reviewedOn": "2026-12-20",
+    "basis": "Published tuner indicative peak figures; not dyno samples."
+  }
+]
