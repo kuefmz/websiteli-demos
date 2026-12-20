@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "note": "Independent third-party dynamometer records. Reported peaks are exact transcriptions. RPM curves use approximate read-offs of plotted engine torque, rounded to 5 Nm, and power computed with PS = torque(Nm) × RPM / 7023.5; they are not raw machine exports. No extrapolation. Sources are linked, not embedded.",
+  "measurements": [
+    {
+      "id": "ref-01",
+      "vehicle": "BMW M5 Competition F90 · 625 PS",
+      "sourceName": "MTO Engineering / Noelle Performance",
+      "note": "Same vehicle, two different test dates: 13 February and 2 March 2020. Modified T3 configuration; not the catalogue Stage 1 or Stage 2. Engine output, no power correction.",
+      "runs": [
+        {
+          "label": "Stock dyno",
+          "date": "2020-02-13",
+          "source": "https://www.noelleperformance.com/site/assets/files/1054/noelle-performance-f90-m5-stock-dyno-test.pdf",
+          "peak": {
+            "ps": 635.4,
+            "psRpm": 6730,
+            "nm": 783.8,
+            "nmRpm": 5020
+          },
+          "samples": [
+            [
+              2000,
+              585
+            ],
+            [
+              2500,
+              675
+            ],
+            [
+              3000,
+              735
+            ],
+            [
+              3500,
+              760
+            ],
+            [
+              4000,
+              765
+            ],
+            [
+              4500,
+              775
+            ],
+            [
+              5000,
+              780
+            ],
+            [
+              5500,
+              765
+            ],
+            [
+              6000,
+              735
+            ],
+            [
+              6500,
+              680
+            ],
+            [
+              7000,
+              620
+            ]
+          ]
+        },
+        {
+          "label": "Modified T3 dyno",
+          "date": "2020-03-02",
+          "source": "https://www.noelleperformance.com/site/assets/files/1054/noelle-performance-f90-m5-tuned-dyno-test.pdf",
+          "peak": {
+            "ps": 841.9,
+            "psRpm": 6475,
+            "nm": 1080.9,
+            "nmRpm": 4050
+          },
+          "samples": [
+            [
+              2000,
+              735
+            ],
+            [
+              2500,
+              980
+            ],
+            [
+              3000,
+              1010
+            ],
+            [
+              3500,
+              1040
+            ],
+            [
+              4000,
+              1075
+            ],
+            [
+              4500,
+              1060
+            ],
+            [
+              5000,
+              1055
+            ],
+            [
+              5500,
+              1015
+            ],
+            [
+              6000,
+              960
+            ],
+            [
+              6500,
+              900
+            ],
+            [
+              7000,
+              790
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ref-13",
+      "vehicle": "BMW 320d F30 · 184 PS",
+      "sourceName": "Microchips Tuning",
+      "note": "Published 19 March 2024; same-car stock and Stage 1 run. Independent workshop result, separate from the catalogue reference.",
+      "runs": [
+        {
+          "label": "Stock dyno",
+          "date": "2024-03-19",
+          "source": "https://microchips-tuning.com/en/work/1083",
+          "peak": {
+            "ps": 184,
+            "nm": 395
+          },
+          "samples": [
+            [
+              1750,
+              380
+            ],
+            [
+              2000,
+              395
+            ],
+            [
+              2250,
+              390
+            ],
+            [
+              2500,
+              390
+            ],
+            [
+              2750,
+              385
+            ],
+            [
+              3000,
+              385
+            ],
+            [
+              3250,
+              370
+            ],
+            [
+              3500,
+              360
+            ],
+            [
+              3750,
+              340
+            ],
+            [
+              4000,
+              320
+            ],
+            [
+              4250,
+              300
+            ]
+          ]
+        },
+        {
+          "label": "Stage 1 dyno",
+          "date": "2024-03-19",
+          "source": "https://microchips-tuning.com/en/work/1083",
+          "peak": {
+            "ps": 228,
+            "nm": 469
+          },
+          "samples": [
+            [
+              1750,
+              415
+            ],
+            [
+              2000,
+              445
+            ],
+            [
+              2250,
+              455
+            ],
+            [
+              2500,
+              465
+            ],
+            [
+              2750,
+              465
+            ],
+            [
+              3000,
+              465
+            ],
+            [
+              3250,
+              455
+            ],
+            [
+              3500,
+              440
+            ],
+            [
+              3750,
+              420
+            ],
+            [
+              4000,
+              400
+            ],
+            [
+              4250,
+              370
+            ],
+            [
+              4500,
+              340
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
